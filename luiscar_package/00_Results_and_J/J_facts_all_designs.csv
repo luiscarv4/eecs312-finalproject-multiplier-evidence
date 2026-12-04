@@ -1,0 +1,6 @@
+Design,Cell,What changed,Submitted,Fingers(FETs),E_fJ,D_ps,A_um2,J_reported,J_recomputed_E*D^2*A,E_vs_D1,D_vs_D1,A_vs_D1,J_vs_D1,J_vs_previous
+D1,mult4x4,Baseline ripple-carry array (16 and2 + 4 half_adder + 8 fa28),Nov 10,392,53.15,920.5,2.82,1.2712e-31,1.2700e-31,1.000,1.000,1.000,1.000,-
+R2,mult4x4_R2,Carry-save array + 3-bit ripple vector-merging adder (rewire only),Nov 27 ~4:53 PM,392,49.08,907.5,2.82,1.1408e-31,1.1398e-31,0.923,0.986,1.000,0.897,0.897
+R3,mult4x4_R3,R2 + 2-inverter buffer (W4P2N -> W12P6N) on all 8 outputs,Nov 28 ~3:30 PM,424,74.65,619.2,4.2,1.2036e-31,1.2021e-31,1.405,0.673,1.489,0.947,1.055
+R3B,mult4x4_R3B,"R3 tapered: P0 no buffer, P1/P2 buffer_4T8, P3-P7 buffer_4T12",Nov 28 ~4:15 PM,420,72.15,619.2,3.95,1.0916e-31,1.0927e-31,1.357,0.673,1.401,0.859,0.907
+R4,mult4x4_R4,"R2 + upsized fa28 output inverters + 2 buffers (P1,P4) + shared-complement half adders",Nov 28 ~6:20 PM,382,59.19,632.0,3.36,7.9326e-32,7.9437e-32,1.114,0.687,1.191,0.624,0.727
